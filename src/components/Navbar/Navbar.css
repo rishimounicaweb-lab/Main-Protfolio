@@ -1,0 +1,281 @@
+/* navbar.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Navbar */
+
+.navbar {
+  width: 100%;
+  height: 90px;
+  padding: 0 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+
+  background: #0f172a;
+ 
+
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+
+  box-shadow: 0 10px 35px rgba(0,0,0,0.04);
+}
+
+/* Decorative Blur Dots */
+
+.navbar::before {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  background: rgba(37, 99, 235, 0.12);
+  border-radius: 50%;
+  top: -120px;
+  left: -100px;
+  filter: blur(60px);
+  z-index: -1;
+}
+
+.navbar::after {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  background: rgba(99, 102, 241, 0.10);
+  border-radius: 50%;
+  right: -80px;
+  top: -80px;
+  filter: blur(60px);
+  z-index: -1;
+}
+
+/* Logo */
+
+.logo {
+  font-size: 34px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logo:hover {
+  transform: scale(1.03);
+}
+
+/* Desktop Links */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  list-style: none;
+}
+
+.nav-links li {
+  position: relative;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+  position: relative;
+}
+
+/* Hover Line Animation */
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 0%;
+  height: 3px;
+  background: linear-gradient(
+    to right,
+    #2563eb,
+    orangered
+  );
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-links a:hover {
+  color: orangered;
+}
+
+/* Mobile Icon */
+
+.mobile-icon {
+  display: none;
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+  z-index: 2000;
+  transition: 0.3s;
+}
+
+.mobile-icon:hover {
+  transform: rotate(90deg);
+}
+
+/* Mobile Menu */
+
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: -100%;
+
+  width: 100%;
+  height: 100vh;
+
+  background: rgba(255,255,255,0.96);
+ 
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  padding: 120px 50px;
+  gap: 35px;
+
+  transition: 0.5s ease-in-out;
+  z-index: 1500;
+}
+
+/* Mobile Decorative Circles */
+
+.mobile-menu::before {
+  content: "";
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  background: rgba(37,99,235,0.10);
+  border-radius: 50%;
+  top: -80px;
+  right: -80px;
+  filter: blur(60px);
+}
+
+.mobile-menu::after {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  background: rgba(99,102,241,0.10);
+  border-radius: 50%;
+  bottom: -50px;
+  left: -50px;
+  filter: blur(50px);
+}
+
+.show-menu {
+  right: 0;
+}
+
+/* Mobile Links */
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #0f172a;
+  font-size: 34px;
+  font-weight: 600;
+  position: relative;
+  transition: 0.3s;
+}
+
+.mobile-menu a:hover {
+  color: #2563eb;
+  transform: translateX(10px);
+}
+
+/* Smooth Fade Animation */
+
+.mobile-menu a {
+  animation: slideFade 0.6s ease forwards;
+}
+
+@keyframes slideFade {
+
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Responsive */
+
+@media screen and (max-width: 1200px) {
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 992px) {
+
+  .nav-links {
+    display: none;
+  }
+
+  .mobile-icon {
+    display: block;
+  }
+
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .logo {
+    font-size: 28px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+
+  .mobile-menu {
+    padding: 1px 35px;
+  }
+
+  .mobile-menu a {
+    font-size: 28px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+    .nav-links a {
+        font-size: 12px;
+    }
+  }

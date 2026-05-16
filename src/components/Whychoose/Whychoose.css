@@ -1,0 +1,171 @@
+/* WhyChooseUs.css */
+
+.why-choose-section {
+  width: 100%;
+  padding: 120px 8%;
+  display: flex;
+  gap: 70px;
+  align-items: center;
+  background: #111827;
+  color: white;
+}
+
+/* Left */
+
+.why-left {
+  flex: 1;
+}
+
+.why-tag {
+  color: #2563eb;
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.why-left h1 {
+  font-size: 25px;
+  line-height: 1.3;
+  color: white;
+  margin-bottom: 30px;
+}
+
+.why-description {
+  color: #d3e0f3;
+  font-size: 20px;
+  line-height: 1.9;
+  margin-bottom: 50px;
+}
+
+/* Feature List */
+
+.why-features {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.why-feature-card {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+}
+
+.why-icon-box {
+  min-width: 75px;
+  height: 75px;
+  background: #eff6ff;
+  border-radius: 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  color: #2563eb;
+}
+
+.why-feature-card h2 {
+  font-size: 32px;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.why-feature-card p {
+  color: #cadbf3;
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+/* Right */
+
+.why-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.testimonial-card {
+  background: white;
+  padding: 70px 50px;
+  border-radius: 35px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.06);
+  position: relative;
+}
+
+.quote-icon {
+  width: 90px;
+  height: 90px;
+  background: #eff6ff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  margin-bottom: 40px;
+  font-size: 34px;
+  color: #2563eb;
+}
+
+.testimonial-text {
+  font-size: 36px;
+  line-height: 1.7;
+  color: #0f172a;
+  margin-bottom: 40px;
+  font-style: italic;
+}
+
+.testimonial-card h3 {
+  font-size: 28px;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.testimonial-card span {
+  color: #c5d7f1;
+  font-size: 17px;
+}
+
+/* Responsive */
+
+@media screen and (max-width: 992px) {
+
+  .why-choose-section {
+    flex-direction: column;
+  }
+
+  .why-left h1 {
+    font-size: 46px;
+  }
+
+  .testimonial-text {
+    font-size: 28px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+
+  .why-choose-section {
+    padding: 90px 5%;
+  }
+
+  .why-left h1 {
+    font-size: 34px;
+  }
+
+  .why-description {
+    font-size: 17px;
+  }
+
+  .why-feature-card h2 {
+    font-size: 24px;
+  }
+
+  .testimonial-text {
+    font-size: 22px;
+  }
+
+  .testimonial-card {
+    padding: 50px 25px;
+  }
+}
